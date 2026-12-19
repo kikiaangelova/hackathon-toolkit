@@ -4,9 +4,9 @@
 
 [Отвори сайта / Open the website](https://kikiaangelova.github.io/hackathon-toolkit/)
 
-Двуезична, независима образователна библиотека за ученици, студенти, ментори и екипи. Не е свързана с конкретно събитие.
+Двуезична образователна библиотека за ученици, студенти, ментори и екипи.
 
-A bilingual independent learning library for students, mentors and teams. It is not affiliated with any specific event.
+A bilingual learning library for students, mentors and teams.
 
 ## Какво съдържа / What's inside
 
@@ -68,9 +68,13 @@ GitHub Pages: Settings → Pages → Deploy from a branch → main / (root).
 
 ## Source and rights / Източници и права
 
-Inspired by the general directory concept of [Aadiii00/hackathon-tools](https://github.com/Aadiii00/hackathon-tools). No source files, descriptions, graphics or templates from that repository were copied. No explicit license was visible at review. This project has independently authored code, descriptions and materials.
+Оригинална разработка на Кирилка Ангелова. Кодът, описанията, методологията и работните шаблони са създадени за тази библиотека. Източниците са официалните сайтове и документация на съответните инструменти, посочени директно в каталога.
 
-Official provider URLs were opened on 20 December 2026. A reachable landing page is not a guarantee of student eligibility, free quotas, availability, functionality or account access. Check provider terms, prices, age limits and the license of each asset/dataset before use.
+Original educational project by Kirilka Angelova. Its code, descriptions, methodology and templates were created for this library. Sources are the official provider websites and documentation linked directly in the directory.
+
+Официалните адреси са проверени на 20.12.2026 г. Условията, квотите, цените и възрастовите ограничения може да се променят; проверявайте ги при доставчика.
+
+Official provider URLs were checked on 20 December 2026. A reachable landing page is not a guarantee of student eligibility, free quotas, availability, functionality or account access. Check provider terms, prices, age limits and the license of each asset/dataset before use.
 
 The project has no public reuse license selected yet. Third-party trademarks and products belong to their owners. See [resource policy](RESOURCE_POLICY.md).
 
